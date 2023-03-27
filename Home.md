@@ -6,16 +6,19 @@
 Welcome to the Momentoon wiki!
  
 
-***
-![image](https://user-images.githubusercontent.com/76732778/227881363-10922521-fd80-4b62-bf0e-a0340e072996.png)
+***  
+![image](https://user-images.githubusercontent.com/76732778/227906484-36eb3a9d-6bcf-40ed-a671-d100042e4b0b.png)
+
+
 
 Our project, Momentoon is A platform application that filter our real-life camera pictures into cartoon-like pictures.
-![image](https://user-images.githubusercontent.com/76732778/227882195-408b4b32-9e62-4add-8216-5d1380010e0b.png)
+ 
+![image](https://user-images.githubusercontent.com/76732778/227906703-205865e1-414d-4045-bfff-6dbd9a3d9cbb.png)
 
 Also, user can edit their photo, publish their unique cartoon so shear their memory.  
-
-![image](https://user-images.githubusercontent.com/76732778/227901915-36d35250-4a74-4b71-a4ca-e1abcbd88c09.png)
-people can follow other users, and see their followed user's activities, as platform does.
+![image](https://user-images.githubusercontent.com/76732778/227906767-9715c311-2920-456a-a4ed-a4319a58bcd6.png)
+ 
+people can follow and see their followed user's activities, as platform does.
 
 ***
 ### Demo video
