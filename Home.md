@@ -12,8 +12,7 @@ Welcome to the Momentoon wiki!
 
 
 Our project, Momentoon is A platform application that filter our real-life camera pictures into cartoon-like pictures.
- 
-![image](https://user-images.githubusercontent.com/76732778/227906703-205865e1-414d-4045-bfff-6dbd9a3d9cbb.png)
+ ![image](https://user-images.githubusercontent.com/76732778/227925307-9a231708-6905-4e06-8796-3d7868755ad4.png)
 
 Also, user can edit their photo, publish their unique cartoon so shear their memory.  
 ![image](https://user-images.githubusercontent.com/76732778/227906767-9715c311-2920-456a-a4ed-a4319a58bcd6.png)
