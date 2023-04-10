@@ -20,7 +20,11 @@ Also, user can edit their photo, publish their unique cartoon so shear their mem
 people can follow and see their followed user's activities, as platform does.
 
 ***
-### Presentation/Demo video
+### Demo video
+https://www.youtube.com/watch?v=sWw9wVSz1DU
+
+***
+### Presentation video
 https://www.youtube.com/watch?v=y8q5Sd5OJos
 
 ***
