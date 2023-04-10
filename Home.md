@@ -33,7 +33,8 @@ https://www.youtube.com/watch?v=y8q5Sd5OJos
 
 ### Used Model
 
-We used PyTorch version of Animegan.
+
+We used PyTorch version of AnimeGAN. AnimeGAN can be found [here](https://github.com/TachibanaYoshino/AnimeGAN), also its pytorch version cab be found [here](https://github.com/ptran1203/pytorch-animeGAN). 
 
 ### Usage
 [[Usage]]
