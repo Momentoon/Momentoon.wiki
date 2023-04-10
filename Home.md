@@ -30,6 +30,11 @@ https://www.youtube.com/watch?v=y8q5Sd5OJos
  ### FaQs
 [[FaQ]]
 ***
+
+### Used Model
+
+We used PyTorch version of Animegan.
+
 ### Usage
 [[Usage]]
 ***
