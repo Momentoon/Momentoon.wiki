@@ -43,5 +43,5 @@ Also, we used [FacialCartoonization](https://github.com/SystemErrorWang/FacialCa
  
 ### License
  
-Available for non-commercial purposes
+Available for non-commercial purposes CC BY-NC-SA 4.0.
 
