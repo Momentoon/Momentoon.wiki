@@ -40,31 +40,31 @@ https://github.com/baronha/react-native-photo-editor
 A photo editing library that can attach stickers and text to images. 
 <br/>In Momentoon, it was used for speech bubble editing functions
 
-#Backend(Server)
-##Pyrebase
+# Backend(Server)
+## Pyrebase
 https://github.com/thisbejim/Pyrebase
 python wrapper used for handling firebase API. 
 
 
-##Opencv
+## Opencv
 ![image](https://user-images.githubusercontent.com/76732778/231058065-633feb6c-cf62-49eb-a25a-a89b338fdf50.png)
 https://opencv.org/
 A open source computer vision library, used for image editing on server.
 
-##Pytorch
+## Pytorch
 https://pytorch.org/features/
 End-To-End Machine learning Framework
 https://pytorch.org/
 
-##Numpy
+## Numpy
 https://numpy.org/F
 Fundmental package for scientific computing with python
 
-##OS
+## OS
 https://docs.python.org/3/library/os.html
 module OS used for handling file in server, so make it enable to filtering images.
 
-##firebase_admin
+## firebase_admin
 https://pypi.org/project/firebase-admin/
 module to access firebase storage.
 
