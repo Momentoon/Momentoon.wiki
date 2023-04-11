@@ -48,6 +48,7 @@ python wrapper used for handling firebase API.
 
 ## Opencv
 ![image](https://user-images.githubusercontent.com/76732778/231058065-633feb6c-cf62-49eb-a25a-a89b338fdf50.png)
+
 https://opencv.org/
 A open source computer vision library, used for image editing on server.
 
@@ -57,7 +58,7 @@ End-To-End Machine learning Framework
 https://pytorch.org/
 
 ## Numpy
-https://numpy.org/F
+https://numpy.org/
 Fundmental package for scientific computing with python
 
 ## OS
