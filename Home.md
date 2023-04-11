@@ -28,6 +28,10 @@ https://www.youtube.com/watch?v=sWw9wVSz1DU
 https://www.youtube.com/watch?v=y8q5Sd5OJos
 
 ***
+ ### Frontend Component Structure
+[[Frontend Component Structure]]
+
+***
  ### Troubleshooting
 [[Troubleshooting]] 
 ***
