@@ -47,15 +47,17 @@ https://www.youtube.com/watch?v=y8q5Sd5OJos
 * AnimeGAN Model
 
 
-We used PyTorch version of AnimeGAN. AnimeGAN can be found [here](https://github.com/TachibanaYoshino/AnimeGAN), also its pytorch version cab be found [here](https://github.com/ptran1203/pytorch-animeGAN). 
+    We used PyTorch version of AnimeGAN. AnimeGAN can be found [here](https://github.com/TachibanaYoshino/AnimeGAN), also its pytorch version cab be         
+    found [here](https://github.com/ptran1203/pytorch-animeGAN). 
 
 
 * The model we trained
 
 
-The AnimeGAN model can train the model from the beginning with a new dataset, and we have created a Naver Webtoon "Windbreaker" dataset to train the model and add it to the model list.
+    The AnimeGAN model can train the model from the beginning with a new dataset, and we have created new dataset to train the 
+    model and add it to the model list.
 
-Also, we used [FacialCartoonization](https://github.com/SystemErrorWang/FacialCartoonization).  FacialCartoonization Copyright is (C) Xinrui Wang All rights reserved. Licensed under the CC BY-NC-SA 4.0. 
+* Also, we used [FacialCartoonization](https://github.com/SystemErrorWang/FacialCartoonization).  FacialCartoonization Copyright is (C) Xinrui Wang All rights reserved. Licensed under the CC BY-NC-SA 4.0. 
 ***
 ### Used Libraries
 [[Used Libraries]]
