@@ -54,8 +54,14 @@ https://www.youtube.com/watch?v=y8q5Sd5OJos
 * The model we trained
 
 
-    The AnimeGAN model can train the model from the beginning with a new dataset, and we have created new dataset to train the 
+    The AnimeGAN model can train the model from the beginning with a new dataset, and we have created Windbreaker dataset to train the 
     model and add it to the model list.
+
+
+  ![image](https://user-images.githubusercontent.com/95958894/232944748-fc8cd8b5-b918-454f-a4be-e1826abe1ecb.png)
+
+
+
 
 * Also, we used [FacialCartoonization](https://github.com/SystemErrorWang/FacialCartoonization).  FacialCartoonization Copyright is (C) Xinrui Wang All rights reserved. Licensed under the CC BY-NC-SA 4.0. 
 ***
