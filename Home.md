@@ -66,6 +66,13 @@ https://www.youtube.com/watch?v=y8q5Sd5OJos
 * Also, we used [FacialCartoonization](https://github.com/SystemErrorWang/FacialCartoonization).  FacialCartoonization Copyright is (C) Xinrui Wang All rights reserved. Licensed under the CC BY-NC-SA 4.0. 
 ***
 ### Application Programming Interface
+1. Main page
+
+2. Upload Image(*Change the picture name like temp1 or 2, 3, 4.jpg)
+
+3. Select Image
+
+4. Get result Image
 
 ***
 ### Used Libraries
