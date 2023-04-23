@@ -54,7 +54,7 @@ https://www.youtube.com/watch?v=y8q5Sd5OJos
 * The model we trained
 
 
-    The AnimeGAN model can train the model from the beginning with a new dataset, and we have created Windbreaker dataset to train the 
+    The AnimeGAN model can train the model from the beginning with a new dataset, and we have created [Windbreaker](https://comic.naver.com/webtoon/list?titleId=602910&weekday=mon) dataset to train the 
     model and add it to the model list.
 
 
