@@ -68,11 +68,17 @@ https://www.youtube.com/watch?v=y8q5Sd5OJos
 ### Application Programming Interface
 1. Main page
 
+![main](https://user-images.githubusercontent.com/95958894/235369017-5ee97bbf-6b68-4dbd-8c61-a1f8c14d271e.png)
+
+
 2. Upload Image(*Change the picture name like temp1 or 2, 3, 4.jpg)
 
-3. Select Image
+![upload](https://user-images.githubusercontent.com/95958894/235368931-ff66bdea-1f71-43a4-a432-e5d54cedaa1f.png)
 
-4. Get result Image
+3. Get result Image
+
+![result](https://user-images.githubusercontent.com/95958894/235368940-82937105-c0bf-46f7-8b31-9078e91a2c2a.png)
+
 
 ***
 ### Used Libraries
