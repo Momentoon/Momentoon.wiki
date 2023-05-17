@@ -66,18 +66,25 @@ https://www.youtube.com/watch?v=y8q5Sd5OJos
 * Also, we used [FacialCartoonization](https://github.com/SystemErrorWang/FacialCartoonization).  FacialCartoonization Copyright is (C) Xinrui Wang All rights reserved. Licensed under the CC BY-NC-SA 4.0. 
 ***
 ### Application Programming Interface
-1. Main page
+1. Download the API folder.
 
-![main](https://user-images.githubusercontent.com/95958894/235369017-5ee97bbf-6b68-4dbd-8c61-a1f8c14d271e.png)
+2. Execute cmd to navigate to the path of the downloaded folder.
 
+3. If you have navigated to the folder path, enter "python3 app.py" and press Enter.
 
-2. Upload Image(*Change the picture name like temp1 or 2, 3, 4.jpg)
+4. If you see an HTTP address, please access the website using the provided HTTP address.
 
-![upload](https://user-images.githubusercontent.com/95958894/235368931-ff66bdea-1f71-43a4-a432-e5d54cedaa1f.png)
+5. Main page
 
-3. Get result Image
+6. Click the "파일 업로드" (Uploading page)
 
-![result](https://user-images.githubusercontent.com/95958894/235368940-82937105-c0bf-46f7-8b31-9078e91a2c2a.png)
+    ※ When uploading a picture, please rename the image file to have a format like "temp1.png".
+
+    ※ The range of numbers should be from 1 to 4 when renaming the image file.
+
+7. Click the "제출" button and wait for the image to be filtered.
+
+8. Click the "홈페이지" and click "파일 목록" for checking results.
 
 
 ***
