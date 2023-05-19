@@ -43,9 +43,9 @@ https://www.youtube.com/watch?v=y8q5Sd5OJos
 [[Usage]]
 ***
 ### Used Deep learning Model
+[[Used Deep learning Model]] 
 
 * AnimeGAN Model
-[[AnimeGAN Model]] 
 
 
     We used PyTorch version of AnimeGAN. AnimeGAN can be found [here](https://github.com/TachibanaYoshino/AnimeGAN), also its pytorch version cab be         
