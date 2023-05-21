@@ -1,5 +1,7 @@
 1. Download the API folder.
 
+https://github.com/Momentoon/Momentoon_API
+
 3. Modify the absolute path at testinput.py to the downloaded folder path
 
     ![image](https://github.com/Momentoon/Momentoon/assets/95958894/610e13ac-2953-435d-b7bd-acec1167ded8)
