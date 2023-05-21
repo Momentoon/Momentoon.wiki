@@ -1,3 +1,24 @@
+## Introduce
+    
+* We created an API for the image-to-webtoon conversion part of the Momentoon project, so that other people can easily experience it.
+
+* Since the Momentoon project is based on Python, We used Flask to create the API.
+
+
+
+
+## Operation mechanism
+1. Run the API server and have the user access the HTPP address to request image upload.
+
+2. When an image upload request is received, 'app.py' executes 'testinpu.py' to retrieve the image from the upload folder and perform filtering.
+
+3. The image with completed filtering is saved in the results folder, and the results can be viewed on the '파일 목록' page.
+
+
+
+
+## How to use
+
 1. Download the API folder.
 
    https://github.com/Momentoon/Momentoon_API
